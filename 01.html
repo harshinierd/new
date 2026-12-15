@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HARDHIK LABEL</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, serif;
+}
+
+body {
+    background: #111;
+    color: white;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #101010;
+}
+
+.logo {
+    font-size: 28px;
+    color: #d6b77a;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+/* HOME */
+.hero {
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    padding: 8%;
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.65)),
+    url("https://images.unsplash.com/photo-1617137968427-85924c800a22")
+    center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    letter-spacing: 5px;
+    color: #e0c18b;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin: 20px 0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 35px;
+    background: #d6b77a;
+    color: #111;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* COLLECTION */
+.collection {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.collection h2 {
+    font-size: 38px;
+    color: #d6b77a;
+    margin-bottom: 40px;
+    letter-spacing: 3px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.product {
+    background: #202020;
+    padding-bottom: 25px;
+    transition: .4s;
+}
+
+.product:hover {
+    transform: translateY(-10px);
+}
+
+.product img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.product h3 {
+    color: #d6b77a;
+    margin: 20px 0 10px;
+}
+
+.product p {
+    color: #ccc;
+    padding: 0 10px;
+}
+
+/* ABOUT */
+.about {
+    background: #d6c5a4;
+    color: #171717;
+    padding: 75px 12%;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+/* CONTACT */
+.contact {
+    text-align: center;
+    padding: 65px 10%;
+}
+
+.contact h2 {
+    color: #d6b77a;
+    margin-bottom: 20px;
+}
+
+/* FOOTER */
+footer {
+    background: #080808;
+    text-align: center;
+    padding: 30px;
+    color: #d6b77a;
+    letter-spacing: 2px;
+}
+
+/* MOBILE */
+@media(max-width: 700px) {
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">HARDHIK LABEL</div>
+
+    <div>
+        <a href="#home">HOME</a>
+        <a href="#collection">COLLECTION</a>
+        <a href="#about">ABOUT</a>
+        <a href="#contact">CONTACT</a>
+    </div>
+</nav>
+
+<!-- HOME -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>HARDHIK<br>LABEL</h1>
+
+        <p>
+            Fashion is not just what you wear.
+            It's how you express yourself.
+            Discover your unique style with us.
+        </p>
+
+        <a href="#collection" class="btn">
+            EXPLORE NOW
+        </a>
+
+    </div>
+
+</section>
+
+<!-- COLLECTION -->
+<section class="collection" id="collection">
+
+    <h2>OUR COLLECTION</h2>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990">
+            <h3>CASUAL WEAR</h3>
+            <p>Simple. Stylish. Comfortable.</p>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22">
+            <h3>PREMIUM WEAR</h3>
+            <p>Look classy. Feel confident.</p>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1618354691438-25bc04584c23">
+            <h3>STREET STYLE</h3>
+            <p>Make your own fashion statement.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+    <h2>ABOUT HARDHIK LABEL</h2>
+
+    <p>
+        Welcome to HARDHIK LABEL.
+        We believe fashion is an expression of personality.
+        Our collection brings together modern trends,
+        premium style and everyday comfort.
+        Be confident. Be unique. Be yourself.
+    </p>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+    <h2>CONTACT US</h2>
+
+    <p>HARDHIK LABEL - Premium Fashion Store</p>
+    <p>Email: hardhiklabel@gmail.com</p>
+    <p>Thank you for visiting our store!</p>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <p>HARDHIK LABEL</p>
+    <p>DEFINE YOUR STYLE.</p>
+    <p>© 2026 ALL RIGHTS RESERVED</p>
+
+</footer>
+
+</body>
+</html>
